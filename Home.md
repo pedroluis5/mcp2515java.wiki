@@ -3,13 +3,15 @@ Welcome to the mcp2515java wiki!
 # Hardware configuration
 The [MCP2515 Board](https://www.amazon.co.uk/MCP2515-Module-TJA1050-Receiver-Controller/dp/B01LYV1L5D) need a hardware modification to word with raspberry. The transceiver TJA1050 work with 5v you need to cut the power line to connect on 5v from raspberry. Follow this [site](https://www.raspberrypi.org/forums/viewtopic.php?t=141052).
 Connect the MCP2515 to the SPI of raspberry
-5v to pin 2
-SCK to pin 23
-SI to pin 19
-SO to pin 21
-CS to pin 24
-GND to pin 6
-VCC to pin 1 
+
+* 5v to pin 2
+* SCK to pin 23
+* SI to pin 19
+* SO to pin 21
+* CS to pin 24
+* GND to pin 6
+* VCC to pin 1
+ 
 
 # How to install
 
